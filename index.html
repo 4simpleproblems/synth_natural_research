@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/logo.png">
+    <title>Natural VS Synthetic Diamonds Research</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
@@ -39,29 +39,29 @@
             transform: translateY(0);
         }
 
-        .viro-orange {
-            color: #f97316;
+        .diamond-blue {
+            color: #60a5fa;
         }
 
-        .viro-btn {
-            border: 1px solid #f97316;
-            color: #f97316;
+        .diamond-btn {
+            border: 1px solid #60a5fa;
+            color: #60a5fa;
             border-radius: 22px;
             transition: all 0.3s ease;
         }
 
-        .viro-btn:hover {
-            background-color: rgba(249, 115, 22, 0.1);
+        .diamond-btn:hover {
+            background-color: rgba(59, 130, 246, 0.1);
         }
 
-        .sp4-btn {
+        .research-btn {
             background-color: rgba(147, 51, 234, 0.1);
             border: 1px solid rgba(192, 132, 252, 0.5);
             border-radius: 22px;
             transition: all 0.3s ease;
         }
 
-        .sp4-btn:hover {
+        .research-btn:hover {
             background-color: rgba(192, 132, 252, 0.2);
             border-color: rgba(192, 132, 252, 1);
             box-shadow: 0 0 15px rgba(192, 132, 252, 0.3);
@@ -122,7 +122,7 @@
             border-color: rgba(255, 255, 255, 0.2);
         }
 
-        .skill-tag {
+        .info-tag {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.1);
             padding: 4px 12px;
@@ -130,53 +130,6 @@
             font-size: 0.8rem;
             color: #ccc;
             white-space: nowrap;
-        }
-
-        .skills-panel {
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            width: 320px;
-            background: rgba(10, 10, 10, 0.95);
-            backdrop-filter: blur(25px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            padding: 24px;
-            opacity: 0;
-            pointer-events: none;
-            transform: translateY(10px);
-            transition: opacity 0.4s ease, transform 0.4s ease;
-            z-index: 2000;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
-        }
-
-        .skills-panel.active {
-            opacity: 1;
-            pointer-events: auto;
-            transform: translateY(0);
-        }
-
-        .close-panel {
-            position: absolute;
-            top: 16px;
-            right: 16px;
-            cursor: pointer;
-            opacity: 0.4;
-            transition: opacity 0.2s ease;
-        }
-
-        .close-panel:hover {
-            opacity: 1;
-        }
-
-        .plus-btn {
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .plus-btn:hover {
-            filter: brightness(1.2);
-            transform: scale(1.05);
         }
 
         .section-fade-bottom {
@@ -247,14 +200,13 @@
 
     <!-- Topbar -->
     <nav class="topbar h-16 flex items-center justify-between px-6 md:px-12">
-        <div class="text-lg tracking-tight">Portfolio</div>
+        <div class="text-lg tracking-tight">Science Research</div>
         <div class="hidden md:flex items-center gap-3">
             <a href="#hero" class="nav-btn" onclick="indicatorScroll(event, this)" title="Home"><i class="fa-solid fa-house"></i></a>
-            <a href="#4sp" class="nav-btn" onclick="indicatorScroll(event, this)" title="4SP"><img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/logo.png" class="w-5 h-5"></a>
-            <a href="#viro" class="nav-btn" onclick="indicatorScroll(event, this)" title="Viro"><img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/viro.png" class="w-5 h-5"></a>
-            <a href="https://discord.gg/zcADhddGQz" target="_blank" class="nav-btn" title="Discord"><i class="fa-brands fa-discord"></i></a>
-            <a href="https://github.com/4simpleproblems" target="_blank" class="nav-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://4sp-organization.github.io" target="_blank" class="nav-btn gap-2" title="Organization"><img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/logo.png" class="w-5 h-5"> Organization</a>
+            <a href="#similarities" class="nav-btn" onclick="indicatorScroll(event, this)" title="Similarities & Differences">Similarities & Differences</a>
+            <a href="#sources" class="nav-btn" onclick="indicatorScroll(event, this)" title="Sources & Locations">Sources & Locations</a>
+            <a href="#processes" class="nav-btn" onclick="indicatorScroll(event, this)" title="Chemical Processes">Chemical Processes</a>
+            <a href="#impacts" class="nav-btn" onclick="indicatorScroll(event, this)" title="Societal Impacts">Societal Impacts</a>
         </div>
         <div class="md:hidden">
             <i class="fa-solid fa-bars opacity-70"></i>
@@ -266,94 +218,96 @@
         <i class="fa-solid fa-chevron-up mb-2"></i>
         <span>Scroll Up</span>
     </a>
-    <a id="fixed-scroll-down" href="#4sp" class="scroll-indicator bottom" onclick="indicatorScroll(event, this)">
+    <a id="fixed-scroll-down" href="#similarities" class="scroll-indicator bottom" onclick="indicatorScroll(event, this)">
         <span>Scroll Down</span>
         <i class="fa-solid fa-chevron-down mt-2"></i>
     </a>
 
     <!-- Sections -->
-    <section id="hero" class="h-screen flex flex-col justify-center items-start text-left px-6 md:px-24 dark-grid-bg snap-section">
-        <div class="max-w-4xl">
-            <h1 class="text-5xl md:text-7xl fade-in-section leading-tight">
-                Hello, my name is <br><span class="tracking-[0.15em]">##### #######</span>
-            </h1>
-            <p class="mt-8 text-gray-400 text-xl md:text-2xl fade-in-section max-w-2xl" style="transition-delay: 0.2s;">
-                I am a developer, UI/UX designer and student that is dedicated to creating platforms to entertain students during school for free with the launch of 4SP MAX. I have been creating a new product called 
-                <span class="relative inline-block group/viro">
-                    <span class="text-white hover:underline cursor-pointer">Viro</span>,
-                    <!-- Bridge to tooltip -->
-                    <span class="absolute -top-8 left-0 w-full h-8"></span>
-                    <!-- Viro Preview Box -->
-                    <span onclick="indicatorScroll(event, {getAttribute: () => '#viro'})" class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-80 p-5 bg-black border border-white/10 rounded-2xl shadow-2xl opacity-0 pointer-events-none group-hover/viro:opacity-100 group-hover/viro:pointer-events-auto transition-all duration-300 delay-500 group-hover/viro:delay-0 transform translate-y-2 group-hover/viro:translate-y-0 z-50 cursor-pointer">
-                        <span class="flex items-center gap-3 mb-3 text-left">
-                            <img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/viro.png" class="w-6 h-6">
-                            <span class="text-white text-lg font-medium">Viro</span>
-                        </span>
-                        <span class="text-zinc-500 text-sm leading-relaxed block overflow-hidden text-left">
-                            Viro is a platform for student athletes to send reactions, send comments, and watch games together with the Team Sessions feature...
-                        </span>
-                        <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-black border-r border-b border-white/10 rotate-45"></span>
-                    </span>
-                </span>
-                which implements something out of my normal reach, going into Stripe and Adsense for some revenue from my platforms/projects.
-            </p>
-            <div class="mt-12 fade-in-section flex flex-wrap gap-4" style="transition-delay: 0.4s;">
-                <a href="#4sp" onclick="indicatorScroll(event, this)" class="sp4-btn px-10 py-4 text-white hover:bg-zinc-900 transition-all border border-zinc-800 rounded-[22px]">View Portfolio</a>
-                <a href="https://github.com/4simpleproblems" target="_blank" class="px-10 py-4 border border-zinc-800 rounded-[22px] text-white hover:bg-zinc-900 transition-all">View GitHub</a>
+    <section id="hero" class="h-screen flex flex-col justify-center items-center text-left px-6 md:px-24 dark-grid-bg snap-section">
+        <div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in-section">
+                <h1 class="text-5xl md:text-7xl leading-tight">
+                    Hello, my name is <br><span class="tracking-[0.1em] diamond-blue">Wyatt</span>
+                </h1>
+                <p class="mt-8 text-gray-400 text-xl md:text-2xl max-w-2xl" style="transition-delay: 0.2s;">
+                    Today I am presenting my Science research on <span class="text-white">Natural VS Synthetic Diamonds</span>. This project explores the similarities, differences, and societal impacts of natural and lab-grown diamonds.
+                </p>
+                <div class="mt-12 flex flex-wrap gap-4" style="transition-delay: 0.4s;">
+                    <a href="#similarities" onclick="indicatorScroll(event, this)" class="research-btn px-10 py-4 text-white hover:bg-zinc-900 transition-all border border-zinc-800 rounded-[22px]">Start Presentation</a>
+                </div>
+            </div>
+            <div class="fade-in-section hidden lg:block" style="transition-delay: 0.3s;">
+                <div class="relative w-full aspect-square max-w-[500px] mx-auto overflow-hidden rounded-[32px] border border-white/10 shadow-2xl group">
+                    <img src="images/diamond_ring.png" alt="Diamond Ring" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+                </div>
             </div>
         </div>
         <div class="section-fade-bottom"></div>
     </section>
 
-    <section id="4sp" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
+    <section id="similarities" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
         <div class="section-fade-top"></div>
         <div class="max-w-6xl mx-auto w-full">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div class="fade-in-section">
-                    <div class="flex items-center gap-4 mb-6">
-                        <img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/logo.png" alt="4SP Logo" class="w-12 h-12">
-                        <h2 class="text-4xl md:text-6xl tracking-tighter">4SP <span class="text-zinc-500 text-xl md:text-2xl tracking-wide">(4simpleproblems)</span></h2>
+                    <h2 class="text-4xl md:text-6xl tracking-tighter mb-8">Similarities & <span class="text-zinc-500">Differences</span></h2>
+                    
+                    <div class="mb-10">
+                        <h3 class="text-2xl diamond-blue mb-4">Similarities</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-gray-300">10 on the Mohs Hardness Scale</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-gray-300">Identical physical and chemical properties</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-gray-300">Same shade, shape, color, and carbon structure</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
+                                <span class="text-gray-300">Both receive official diamond certifications</span>
+                            </li>
+                        </ul>
                     </div>
-                    <p class="text-gray-400 text-xl leading-relaxed mb-6">
-                        4SP (4simpleproblems) is a 'student toolkit' where on the surface it looks as if it is actually a student platform, with apps such as Notes, Dictionary and Countdowns which seem harmless, with equally professionally styled pages for playing sounds during class with the soundboard, play 1600+ games with the 4SP Games page, and message eachother in the private messenger.
-                    </p>
-                    <div class="mb-8">
-                        <div class="flex items-center gap-2">
-                            <span class="skill-tag">HTML</span>
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">Firebase</span>
-                            <div class="plus-btn w-8 h-8 flex items-center justify-center bg-purple-500/20 border border-purple-500/40 rounded-lg text-purple-400" onclick="togglePanel('4sp')">
-                                <i class="fa-solid fa-plus text-xs"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <ul class="space-y-4 mb-10">
-                        <li class="flex items-center gap-4 fade-in-section" style="transition-delay: 0.3s;">
-                            <div class="w-2 h-2 bg-purple-500 rounded-full shadow-[0_0_10px_rgba(168,85,247,0.5)]"></div>
-                            <span class="text-lg">Reached over <span class="text-white">500+ users</span> globally</span>
-                        </li>
-                    </ul>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="https://4sp-organization.github.io" target="_blank" class="sp4-btn px-8 py-3 text-white inline-block">Visit 4SP Organization</a>
-                        <a href="4sp_history.html" class="btn-blue px-8 py-3 inline-block">4SP History</a>
+
+                    <div>
+                        <h3 class="text-2xl text-zinc-500 mb-4">Differences</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+                                <span class="text-gray-300">Natural: Mineral crystals, feathers, or clouds (inclusions)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+                                <span class="text-gray-300">Synthetic: May show dark graphite spots</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+                                <span class="text-gray-300">Price: Natural diamonds cost significantly more</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <div class="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+                                <span class="text-gray-300">Supply: Lab-grown diamonds are nearly unlimited</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
                 <div class="fade-in-section" style="transition-delay: 0.4s;">
                     <div class="bg-zinc-900/50 backdrop-blur-sm border border-zinc-800 p-10 round-card shadow-2xl relative overflow-hidden group">
                         <div class="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-100 transition-opacity">
-                            <i class="fa-solid fa-code text-4xl text-purple-500"></i>
+                            <i class="fa-solid fa-gem text-4xl diamond-blue"></i>
                         </div>
-                        <div class="flex items-center gap-2 mb-8">
-                            <div class="w-3 h-3 rounded-full bg-red-500/50"></div>
-                            <div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
-                            <div class="w-3 h-3 rounded-full bg-green-500/50"></div>
-                        </div>
-                        <div class="space-y-4 font-mono text-sm md:text-base text-purple-400">
-                            <p class="opacity-70">> Initializing 4SP V5...</p>
-                            <p class="opacity-80">> Loading user database...</p>
-                            <p class="opacity-90">> 512 users connected active.</p>
-                            <p class="opacity-100 text-green-400">> System: SECURE_BYPASS_ENABLED</p>
-                            <p class="text-white mt-6 pt-6 border-t border-zinc-800">> Welcome to the future of student tools.</p>
+                        <div class="space-y-4 font-mono text-sm md:text-base text-blue-400">
+                            <p class="opacity-70">> Hardness: 10/10</p>
+                            <p class="opacity-80">> Composition: Pure Carbon</p>
+                            <p class="opacity-90">> Structure: Isometric-Cubic</p>
+                            <p class="opacity-100 text-green-400">> Match Found: 99.9% Chemical Identicality</p>
                         </div>
                     </div>
                 </div>
@@ -362,48 +316,136 @@
         <div class="section-fade-bottom"></div>
     </section>
 
-    <section id="viro" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
+    <section id="sources" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
         <div class="section-fade-top"></div>
         <div class="max-w-6xl mx-auto w-full">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div class="order-2 lg:order-1 fade-in-section" style="transition-delay: 0.4s;">
                     <div class="bg-zinc-900/40 border border-zinc-800 p-10 round-card shadow-2xl relative group">
                         <div class="flex justify-between items-center mb-10">
-                            <div class="text-3xl tracking-tighter viro-orange">Viro</div>
+                            <div class="text-3xl tracking-tighter diamond-blue">Mantle vs Lab</div>
                             <div class="flex gap-3">
-                                <div class="w-10 h-10 rounded-full bg-orange-500/10 flex items-center justify-center">
-                                    <i class="fa-solid fa-basketball text-sm viro-orange"></i>
+                                <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center">
+                                    <i class="fa-solid fa-volcano text-sm diamond-blue"></i>
                                 </div>
                             </div>
                         </div>
-                        <div class="space-y-6">
-                            <div class="h-4 bg-zinc-800 rounded-full w-3/4"></div>
-                            <div class="h-4 bg-zinc-800 rounded-full w-5/6"></div>
-                            <div class="h-14 bg-orange-600 rounded-2xl w-full flex items-center justify-center text-white text-lg shadow-lg shadow-orange-900/20 hover:scale-[1.02] transition-transform cursor-pointer">
-                                Join the Conversation
+                        <div class="space-y-6 text-gray-400 text-sm">
+                            <div class="flex flex-col gap-2">
+                                <span class="text-white">Natural Locations:</span>
+                                <div class="h-4 bg-zinc-800 rounded-full w-full"></div>
+                                <p>Deep Earth Mantle (150-200km deep)</p>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <span class="text-white">Synthetic Ingredients:</span>
+                                <div class="h-4 bg-zinc-800 rounded-full w-3/4"></div>
+                                <p>Graphite, Methane, Hydrogen, Seeds</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="order-1 lg:order-2 fade-in-section">
-                    <div class="flex items-center gap-4 mb-6">
-                        <img src="https://raw.githubusercontent.com/4SP-Organization/4sp-organization.github.io/main/images/viro.png" alt="Viro Logo" class="w-12 h-12">
-                        <h2 class="text-4xl md:text-6xl tracking-tighter viro-orange">Viro</h2>
-                    </div>
-                    <p class="text-gray-400 text-xl leading-relaxed mb-6">
-                        Viro is a platform for student athletes to send reactions, send comments, and watch games together with the Team Sessions feature, message each other either privately or all in a group with the Direct Messaging and Team Messaging features and collaborate and share your favorite game highlights with the Highlights page, all with a follower-based system for interacting.
-                    </p>
-                    <div class="mb-8">
-                        <div class="flex items-center gap-2">
-                            <span class="skill-tag">Stripe</span>
-                            <span class="skill-tag">AdSense</span>
-                            <div class="plus-btn w-8 h-8 flex items-center justify-center bg-orange-500/20 border border-orange-500/40 rounded-lg text-orange-400" onclick="togglePanel('viro')">
-                                <i class="fa-solid fa-plus text-xs"></i>
+                    <h2 class="text-4xl md:text-6xl tracking-tighter diamond-blue mb-8">Sources & Locations</h2>
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-2xl text-white mb-4">Natural Environment</h3>
+                            <p class="text-gray-400 text-lg leading-relaxed">
+                                Natural diamonds are primarily found deep within the **Earth's mantle** in volcanic, pipe-like rock formations called **Kimberlite pipes**. They form under extreme pressure and heat over millions of years.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl text-white mb-4">Synthetic Ingredients</h3>
+                            <p class="text-gray-400 text-lg leading-relaxed">
+                                To create diamonds in a lab, scientists use:
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-4">
+                                <span class="info-tag">High-purity Graphite</span>
+                                <span class="info-tag">Methane Gas</span>
+                                <span class="info-tag">Hydrogen Gas</span>
+                                <span class="info-tag">Metal Catalysts</span>
+                                <span class="info-tag">Diamond Seed Crystals</span>
                             </div>
                         </div>
                     </div>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="https://viro-sports.gleeze.com" target="_blank" class="viro-btn px-10 py-4 inline-block hover:shadow-lg transition-all">Launch Viro</a>
+                </div>
+            </div>
+        </div>
+        <div class="section-fade-bottom"></div>
+    </section>
+
+    <section id="processes" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
+        <div class="section-fade-top"></div>
+        <div class="max-w-6xl mx-auto w-full">
+            <h2 class="text-4xl md:text-6xl tracking-tighter mb-12 text-center">Chemical <span class="diamond-blue">Processes</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-zinc-900/30 border border-zinc-800 p-8 round-card fade-in-section">
+                    <h3 class="text-2xl diamond-blue mb-4">HPHT (High-Pressure/High-Temperature)</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        This method mimics the natural formation process. A diamond seed, graphite, and a metal catalyst are placed in a chamber.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li>• Pressure: 5 GPa (850,000+ psi)</li>
+                        <li>• Temperature: 1,300 - 1,600°C</li>
+                        <li>• Process: Molten metal dissolves carbon, crystallizing it onto the seed.</li>
+                    </ul>
+                </div>
+                <div class="bg-zinc-900/30 border border-zinc-800 p-8 round-card fade-in-section" style="transition-delay: 0.2s;">
+                    <h3 class="text-2xl diamond-blue mb-4">CVD (Chemical Vapor Deposition)</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        This technique involves a vacuum chamber filled with carbon-rich gases (methane) and hydrogen.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li>• Temperature: 900 - 1,200°C</li>
+                        <li>• Process: Gases are heated to form plasma, breaking down molecules.</li>
+                        <li>• Growth: Carbon atoms deposit layer by layer onto a diamond seed.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="section-fade-bottom"></div>
+    </section>
+
+    <section id="impacts" class="min-h-screen py-32 px-6 md:px-24 flex flex-col justify-center snap-section">
+        <div class="section-fade-top"></div>
+        <div class="max-w-6xl mx-auto w-full">
+            <h2 class="text-4xl md:text-6xl tracking-tighter mb-12 text-center">Societal <span class="diamond-blue">Impacts</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="fade-in-section">
+                    <h3 class="text-2xl text-green-400 mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-check"></i> Positive Impacts
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-white font-medium mb-2">Ethical Sourcing</h4>
+                            <p class="text-gray-400 text-sm">Synthetic diamonds avoid "conflict diamonds" and human rights abuses often linked to traditional mining.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-medium mb-2">Affordability</h4>
+                            <p class="text-gray-400 text-sm">Lab-grown diamonds are 20-40% cheaper, making luxury more accessible to everyone.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-medium mb-2">Environmental Benefits</h4>
+                            <p class="text-gray-400 text-sm">Reduced land disruption, deforestation, and habitat destruction compared to open-pit mining.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in-section" style="transition-delay: 0.2s;">
+                    <h3 class="text-2xl text-red-400 mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-exclamation"></i> Negative Impacts
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-white font-medium mb-2">Job Displacement</h4>
+                            <p class="text-gray-400 text-sm">Traditional mining provides millions of jobs in developing nations; synthetic growth could threaten these economies.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-medium mb-2">High Energy Consumption</h4>
+                            <p class="text-gray-400 text-sm">Lab production requires massive amounts of electricity. If not from renewable sources, it has a high carbon footprint.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-medium mb-2">Market Volatility</h4>
+                            <p class="text-gray-400 text-sm">The unlimited supply of lab diamonds can lead to rapid price drops, affecting resale value and investment stability.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -411,76 +453,8 @@
     </section>
 
     <footer id="footer" class="py-20 text-center text-gray-500 text-sm border-t border-zinc-900/50 snap-section">
-        <div class="flex justify-center gap-8 mb-8">
-            <a href="https://discord.gg/zcADhddGQz" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-discord text-xl"></i></a>
-            <a href="https://github.com/4simpleproblems" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
-        </div>
-        <p class="tracking-widest uppercase text-[10px]">&copy; 2026 Portfolio / Made with ❤️ from 4SP</p>
+        <p class="tracking-widest uppercase text-[10px]">&copy; 2026 Science Research / Made with ❤️ from 4SP</p>
     </footer>
-
-    <!-- Panels -->
-    <div id="panel-4sp" class="skills-panel">
-        <div class="close-panel" onclick="togglePanel('4sp')">
-            <i class="fa-solid fa-xmark"></i>
-        </div>
-        <h3 class="text-xl mb-6 tracking-tight">4SP Technical Stack</h3>
-        <div class="space-y-6">
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-zinc-500 mb-3">Core Knowledge</h4>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-tag">HTML</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">CSS</span>
-                    <span class="skill-tag">Tailwind CSS</span>
-                    <span class="skill-tag">Proxying</span>
-                </div>
-            </div>
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-zinc-500 mb-3">Firebase Ecosystem</h4>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-tag">Authentication</span>
-                    <span class="skill-tag">Firestore</span>
-                    <span class="skill-tag">Cloud Functions</span>
-                    <span class="skill-tag">Secrets Management</span>
-                </div>
-            </div>
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-zinc-500 mb-3">Infrastructure</h4>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-tag">GitHub</span>
-                    <span class="skill-tag">Vercel</span>
-                    <span class="skill-tag">Dynu</span>
-                    <span class="skill-tag">Surge.sh</span>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div id="panel-viro" class="skills-panel">
-        <div class="close-panel" onclick="togglePanel('viro')">
-            <i class="fa-solid fa-xmark"></i>
-        </div>
-        <h3 class="text-xl mb-6 tracking-tight viro-orange">Viro Advanced Stack</h3>
-        <div class="space-y-6">
-            <p class="text-sm text-zinc-500">Building on the foundations from 4SP, Viro introduced advanced integration patterns.</p>
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-zinc-500 mb-3">Financial & Media</h4>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-tag">Stripe</span>
-                    <span class="skill-tag">Google AdSense</span>
-                    <span class="skill-tag">Firebase Storage</span>
-                </div>
-            </div>
-            <div>
-                <h4 class="text-xs uppercase tracking-widest text-zinc-500 mb-3">Base Technologies</h4>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-tag">Real-time Data</span>
-                    <span class="skill-tag">User Scaling</span>
-                    <span class="skill-tag">UI/UX Design</span>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <script>
         const observerOptions = { threshold: 0.1 };
@@ -499,7 +473,7 @@
         // Advanced Scroll Management
         const upIndicator = document.getElementById('fixed-scroll-up');
         const downIndicator = document.getElementById('fixed-scroll-down');
-        const sections = ['hero', '4sp', 'viro', 'footer'];
+        const sections = ['hero', 'similarities', 'sources', 'processes', 'impacts', 'footer'];
         let isAutoScrolling = false;
         let scrollTimeout;
 
@@ -549,7 +523,6 @@
         }
 
         window.addEventListener('scroll', () => {
-            // Fade indicators during manual scroll
             if (!isAutoScrolling) {
                 upIndicator.style.opacity = '0';
                 downIndicator.style.opacity = '0';
@@ -557,13 +530,10 @@
 
             clearTimeout(scrollTimeout);
             scrollTimeout = setTimeout(() => {
-                // If we were auto-scrolling (from indicator click or snap), 
-                // we don't want to trigger another snap.
                 if (!isAutoScrolling) {
                     snapToSection();
                 }
                 
-                // Always update indicators and restore opacity after scroll stops
                 upIndicator.style.opacity = '';
                 downIndicator.style.opacity = '';
                 updateScrollIndicators();
@@ -585,7 +555,6 @@
                     top: targetEl.offsetTop,
                     behavior: 'smooth'
                 });
-                // Long enough for smooth scroll to finish
                 setTimeout(() => { isAutoScrolling = false; }, 1000);
             }
         }
@@ -603,28 +572,7 @@
             }
         }
 
-        // Initialize indicators
         window.addEventListener('load', updateScrollIndicators);
-
-        function togglePanel(type) {
-            const panel4sp = document.getElementById('panel-4sp');
-            const panelViro = document.getElementById('panel-viro');
-            
-            if (type === '4sp') {
-                panelViro.classList.remove('active');
-                panel4sp.classList.toggle('active');
-            } else if (type === 'viro') {
-                panel4sp.classList.remove('active');
-                panelViro.classList.toggle('active');
-            }
-        }
-
-        window.onclick = function(event) {
-            if (!event.target.closest('.skills-panel') && !event.target.closest('.plus-btn')) {
-                document.getElementById('panel-4sp').classList.remove('active');
-                document.getElementById('panel-viro').classList.remove('active');
-            }
-        }
     </script>
 </body>
 </html>
